@@ -1,0 +1,8 @@
+data/
+*.zip
+*.tar.xz
+__pycache__/
+results/model.pt
+results/scores.csv
+.env
+.streamlit/secrets.toml
